@@ -150,8 +150,8 @@ function scaleSections() {
     const sectionsToScale = [
         { innerId: 'heroInner', sectionId: 'heroSection', designHeight: 944 },          // 930 hero + 14 gold bar
         { innerId: 'walimaEnInner', sectionId: 'walimaEnSection', designHeight: 1140 }, // English Dawat & Walima
-        { innerId: 'walimaHiInner', sectionId: 'walimaHiSection', designHeight: 1120 }, // Hindi Dawat & Walima
-        { innerId: 'walimaUrInner', sectionId: 'walimaUrSection', designHeight: 1120 }, // Urdu Dawat & Walima
+        { innerId: 'walimaHiInner', sectionId: 'walimaHiSection', designHeight: 1140 }, // Hindi Dawat & Walima
+        { innerId: 'walimaUrInner', sectionId: 'walimaUrSection', designHeight: 1190 }, // Urdu Dawat & Walima
         { innerId: 'footerInner', sectionId: 'footerSection', designHeight: 1595 }      // Gift, Note, Thank You, RSVP & Nav
     ];
 
